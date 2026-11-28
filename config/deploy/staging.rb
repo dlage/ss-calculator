@@ -1,3 +1,5 @@
+abort "The old usaserver4 deployment stage is retired. Run cap -f Capfile.apps01 apps01 deploy:check."
+
 # server-based syntax
 # ======================
 # Defines a single server with a list of roles and multiple properties.
