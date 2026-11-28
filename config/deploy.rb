@@ -10,7 +10,7 @@ set :repo_url, "git@github.com:dlage/ss-calculator.git"
 # Default deploy_to directory is /var/www/my_app_name
 # set :deploy_to, "/var/www/my_app_name"
 set :deploy_to, "/srv/www/ss-calculator"
-set :default_env, { path: '/opt/ruby/3.4.11/bin:/usr/local/bin:/usr/bin:/bin', rails_groups: 'assets' }
+set :default_env, { path: '/opt/ruby/4.0.10/bin:/usr/local/bin:/usr/bin:/bin', rails_groups: 'assets' }
 
 # Default value for :format is :airbrussh.
 # set :format, :airbrussh

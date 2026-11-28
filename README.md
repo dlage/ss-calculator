@@ -1,10 +1,10 @@
 # SS Calculator
 
-SS Calculator runs on Ruby 3.4.11, Rails 8.1 and PostgreSQL. JavaScript and CSS use esbuild through jsbundling-rails and cssbundling-rails. Bootstrap 4 and Turbolinks are retained to preserve the existing templates and navigation behavior.
+SS Calculator runs on Ruby 4.0.10, Rails 8.1 and PostgreSQL. JavaScript and CSS use esbuild through jsbundling-rails and cssbundling-rails. Bootstrap 4 and Turbolinks are retained to preserve the existing templates and navigation behavior.
 
 ## Development and tests
 
-Install Ruby 3.4.11, Node 22 or newer, PostgreSQL and native gem dependencies (`libpq-dev`, `libicu-dev`, `libyaml-dev`, a C/C++ toolchain). `ops/install-ruby.sh` builds the checksum-verified Ruby release under `/opt/ruby/3.4.11` on Ubuntu; run it as root after installing its documented dependencies.
+Install Ruby 4.0.10, Node 22 or newer, PostgreSQL and native gem dependencies (`libpq-dev`, `libicu-dev`, `libyaml-dev`, a C/C++ toolchain). `ops/install-ruby.sh` builds the checksum-verified Ruby release under `/opt/ruby/4.0.10` on Ubuntu; run it as root after installing its documented dependencies.
 
 Create a local PostgreSQL role matching your operating-system username, with permission to create disposable test databases. Then run:
 
@@ -25,7 +25,7 @@ For local Docker development, run `docker compose run --rm web bundle exec rails
 
 ## Deploy on apps01
 
-The live app uses `/srv/www/ss-calculator-live/current`, the local PostgreSQL database `ss_calculator_live`, and RVM Ruby 3.4.11 with gemset `ss-calculator`. Capistrano connects as `dinis` to `usaserver4.senolage.net` on the existing IP. Use a trusted network or SSH jump host, verify the host key, and make the GitHub SSH agent available to the deployment session.
+The live app uses `/srv/www/ss-calculator-live/current`, the local PostgreSQL database `ss_calculator_live`, and RVM Ruby 4.0.10 with gemset `ss-calculator`. Capistrano connects as `dinis` to `usaserver4.senolage.net` on the existing IP. Use a trusted network or SSH jump host, verify the host key, and make the GitHub SSH agent available to the deployment session.
 
 ```sh
 bundle exec cap -f Capfile.apps01 apps01 deploy:check

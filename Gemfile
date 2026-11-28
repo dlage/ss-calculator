@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '~> 3.4.0'
+ruby '4.0.10'
 gem 'rails', '~> 8.1.4'
 gem 'pg', '~> 1.6'
 gem 'puma', '~> 7.1'

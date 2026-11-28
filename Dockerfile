@@ -1,4 +1,4 @@
-FROM ruby:3.4.11-slim-bookworm
+FROM ruby:4.0.10-slim-bookworm
 COPY --from=node:22-bookworm-slim /usr/local/ /usr/local/
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential libpq-dev libicu-dev zlib1g-dev pkg-config git ca-certificates && rm -rf /var/lib/apt/lists/*
 WORKDIR /myapp
